@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Management - Elite Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin-style.css">
+    <style>
+        /* Specific Styles for Customers Page */
+        .cust-avatar {
+            width: 35px;
+            height: 35px;
+            background: var(--admin-gold);
+            color: #000;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .action-link {
+            color: #007bff;
+            text-decoration: none;
+            font-size: 13px;
+            margin-right: 10px;
+        }
+        .action-link.delete { color: #dc3545; }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="admin-logo">Elite Admin</div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html">📊 Dashboard</a></li>
+            <li><a href="manage-products.html">⌚ Manage Products</a></li>
+            <li><a href="orders.html">📦 Orders</a></li>
+            <li class="active"><a href="customers.html">👥 Customers</a></li>
+            <li class="logout"><a href="../index.html">🚪 Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <header class="top-bar">
+            <h1>Customer Database</h1>
+            <div class="search-box">
+                <input type="text" placeholder="Search by name or email..." style="padding: 10px; width: 300px; border: 1px solid #ddd;">
+            </div>
+        </header>
+
+        
+
+        <div class="data-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <p>Total Registered Customers: <strong>1,240</strong></p>
+                <button class="btn-add" style="font-size: 12px;">📥 Export CSV</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Email Address</th>
+                        <th>Location</th>
+                        <th>Total Orders</th>
+                        <th>Total Spent</th>
+                        <th>Joined Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="display: flex; align-items: center;">
+                            <span class="cust-avatar">RS</span> Rahul Sharma
+                        </td>
+                        <td>rahul.s@example.com</td>
+                        <td>Mumbai, IN</td>
+                        <td>04</td>
+                        <td><strong>$12,400</strong></td>
+                        <td>12 Oct 2024</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a>
+                            <a href="#" class="action-link delete">Block</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="display: flex; align-items: center;">
+                            <span class="cust-avatar">AP</span> Anjali Patel
+                        </td>
+                        <td>anjali.p@example.com</td>
+                        <td>Delhi, IN</td>
+                        <td>01</td>
+                        <td><strong>$2,850</strong></td>
+                        <td>05 Nov 2024</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a>
+                            <a href="#" class="action-link delete">Block</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="display: flex; align-items: center;">
+                            <span class="cust-avatar">JD</span> John Doe
+                        </td>
+                        <td>john.d@global.com</td>
+                        <td>London, UK</td>
+                        <td>08</td>
+                        <td><strong>$45,200</strong></td>
+                        <td>20 Jan 2024</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a>
+                            <a href="#" class="action-link delete">Block</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>

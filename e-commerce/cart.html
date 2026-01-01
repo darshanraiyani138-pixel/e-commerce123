@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Elite Watches</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart-style.css"> 
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">Elite Watches</a>
+            
+            <ul class="nav-links">
+                <li><a href="men-category.html">Men</a></li>
+                <li><a href="women-category.html">Women</a></li>
+                <li><a href="collections.html">Exclusive</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+            </ul>
+
+            <div class="nav-auth-and-icons">
+    <!-- <a href="javascript:void(0)" class="icon-btn search-icon" onclick="openSearch()">🔍</a>  -->
+    
+    <a href="login.html" class="auth-link login-btn">Login</a>
+    <a href="register.html" class="auth-link register-btn">Register</a>
+    
+    <a href="cart.html" class="icon-btn cart-icon" style="text-decoration: none;">🛒</a>
+</div>
+        </nav>
+    </header>
+
+    <main class="cart-page-main container">
+        
+        <h1 class="cart-title">Your Shopping Bag</h1>
+
+        <div class="cart-content-grid">
+            
+            <div class="cart-items-list">
+                
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1647633783533-de8d1722888e?q=80&w=810&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Golden Chronograph" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Golden Chronograph - Signature Series</h3>
+                        <p class="item-sku">SKU: GC-4500</p>
+                        <p class="item-price-small">$4,500.00</p>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                    <div class="item-quantity">
+                        <input type="number" value="1" min="1" class="quantity-input">
+                    </div>
+                    <div class="item-total-price">
+                        $4,500.00
+                    </div>
+                </div>
+                
+                <div class="cart-item">
+                    <img src="./images/20.jpg" alt="Black Leather Classic" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Black Leather Classic - Legacy Edition</h3>
+                        <p class="item-sku">SKU: BLC-2850</p>
+                        <p class="item-price-small">$2,850.00</p>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                    <div class="item-quantity">
+                        <input type="number" value="1" min="1" class="quantity-input">
+                    </div>
+                    <div class="item-total-price">
+                        $2,850.00
+                    </div>
+                </div>
+                
+                <a href="index.html" class="continue-shopping">← Continue Shopping</a>
+            </div>
+
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-line">
+                    <span>Subtotal:</span>
+                    <span>$7,350.00</span>
+                </div>
+                <div class="summary-line">
+                    <span>Shipping Estimate:</span>
+                    <span>FREE</span>
+                </div>
+                <div class="summary-line tax-line">
+                    <span>Taxes:</span>
+                    <span>$588.00</span>
+                </div>
+                
+                <div class="summary-line grand-total">
+                    <h3>Grand Total:</h3>
+                    <h3>$7,938.00</h3>
+                </div>
+                
+                <button class="checkout-btn">Proceed to Secure Checkout</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content container">
+            <p>&copy; 2025 Elite Watches. Luxury Timepieces.</p>
+            <div class="footer-links">
+                <a href="#">Warranty</a> | <a href="#">Privacy</a> | <a href="#">Follow Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

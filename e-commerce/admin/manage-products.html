@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Manage Products</title>
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="admin-logo">Elite Admin</div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html">📊 Dashboard</a></li>
+            <li class="active"><a href="manage-products.html">⌚ Manage Products</a></li>
+            <li><a href="orders.html">📦 Orders</a></li>
+            <li><a href="customers.html">👥 Customers</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <div class="header-with-btn">
+            <h1>Product Inventory</h1>
+           <a href="add-product.html" class="btn-add" style="text-decoration: none;">+ Add New Watch</a>
+        </div>
+
+        <div class="data-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Watch Name</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="../images/11.jpg" width="40"></td>
+                        <td>Signature Gold</td>
+                        <td>$4,500</td>
+                        <td>12</td>
+                        <td><button class="edit">Edit</button> <button class="delete">Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

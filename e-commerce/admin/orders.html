@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Orders - Elite Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin-style.css">
+    <style>
+        /* Specific Styles for Orders Page */
+        .status-select {
+            padding: 5px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            background: #fff;
+            cursor: pointer;
+        }
+        .view-btn {
+            background: #eee;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .view-btn:hover { background: var(--admin-gold); color: #000; }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="admin-logo">Elite Admin</div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html">📊 Dashboard</a></li>
+            <li><a href="manage-products.html">⌚ Manage Products</a></li>
+            <li class="active"><a href="orders.html">📦 Orders</a></li>
+            <li><a href="customers.html">👥 Customers</a></li>
+            <li class="logout"><a href="../index.html">🚪 Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <header class="top-bar">
+            <h1>Customer Orders</h1>
+            <div class="filter-box">
+                <input type="text" placeholder="Search Order ID..." id="orderSearch" style="padding: 8px; border: 1px solid #ddd;">
+            </div>
+        </header>
+
+        
+
+        <div class="data-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Date</th>
+                        <th>Customer</th>
+                        <th>Total Amount</th>
+                        <th>Payment</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>#EW-2025-001</strong></td>
+                        <td>Dec 15, 2025</td>
+                        <td>Rahul Sharma<br><small>rahul@example.com</small></td>
+                        <td>$4,500.00</td>
+                        <td>Credit Card</td>
+                        <td><span class="badge success">Delivered</span></td>
+                        <td>
+                            <button class="view-btn">View Details</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>#EW-2025-002</strong></td>
+                        <td>Dec 16, 2025</td>
+                        <td>Sneha Patel<br><small>sneha@example.com</small></td>
+                        <td>$2,850.00</td>
+                        <td>PayPal</td>
+                        <td><span class="badge warning">Processing</span></td>
+                        <td>
+                            <select class="status-select">
+                                <option>Update Status</option>
+                                <option>Shipped</option>
+                                <option>Delivered</option>
+                                <option>Cancelled</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>#EW-2025-003</strong></td>
+                        <td>Dec 17, 2025</td>
+                        <td>Amit Verma<br><small>amit@example.com</small></td>
+                        <td>$7,350.00</td>
+                        <td>Bank Transfer</td>
+                        <td><span class="badge" style="background:#cfe2ff; color:#084298;">Shipped</span></td>
+                        <td>
+                            <button class="view-btn">Track Order</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="margin-top: 20px; text-align: right;">
+            <button style="padding: 5px 15px; cursor: pointer;">Previous</button>
+            <button style="padding: 5px 15px; cursor: pointer; background: var(--admin-dark); color: white;">1</button>
+            <button style="padding: 5px 15px; cursor: pointer;">2</button>
+            <button style="padding: 5px 15px; cursor: pointer;">Next</button>
+        </div>
+    </main>
+
+</body>
+</html>

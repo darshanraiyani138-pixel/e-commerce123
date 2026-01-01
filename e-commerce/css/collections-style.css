@@ -1,0 +1,153 @@
+/* CSS/collections-style.css */
+
+/* --- 1. Header and Intro --- */
+.collections-page-main {
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.page-title {
+    font-size: 3em;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.collection-intro {
+    text-align: center;
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* --- 2. Main Shop Grid Layout (Sidebar + Products) --- */
+.shop-content-grid {
+    display: grid;
+    grid-template-columns: 250px 1fr; /* Fixed sidebar width, rest for products */
+    gap: 40px;
+}
+
+/* --- 3. Sidebar Filters --- */
+.sidebar-filters {
+    padding: 20px;
+    background: var(--background-light); /* Light background for contrast */
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.filter-heading {
+    font-size: 1.5em;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+}
+
+.filter-group {
+    margin-bottom: 30px;
+}
+
+.filter-group h4 {
+    font-size: 1.2em;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.apply-filters-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.apply-filters-btn:hover {
+    background-color: #333;
+}
+
+
+/* --- 4. Products Container (Sorting Bar) --- */
+.sort-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-count {
+    color: #666;
+}
+
+#product-sort {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+/* --- 5. Product Grid --- */
+.collections-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Reusing .product-card styles from style.css */
+
+/* --- 6. Pagination --- */
+.pagination {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.pagination a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: var(--secondary-color);
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.pagination a.active-page, .pagination a:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+
+/* --- 7. Mobile Responsiveness --- */
+@media (max-width: 900px) {
+    .shop-content-grid {
+        grid-template-columns: 1fr; /* Stack sidebar and products */
+        gap: 30px;
+    }
+    .collections-product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Smaller cards on mobile */
+    }
+    .sidebar-filters {
+        /* Optional: Hide sidebar initially and show button to toggle */
+        display: block; 
+    }
+    .sort-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}

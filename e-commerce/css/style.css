@@ -1,0 +1,430 @@
+/* CSS/style.css */
+
+/* ------------------ Base and Variables ------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Theme Colors: Luxury and Premium */
+    --primary-color: #c9b466; /* Gold/Amber Accent */
+    --secondary-color: #1a1a1a; /* Dark Black */
+    --text-dark: #333;
+    --text-light: #ffffff;
+    --background-light: #f5f5f5; 
+    --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.3s;
+    color: inherit; /* Inherit color unless explicitly set */
+}
+
+/* ------------------ 1. Header and Navigation ------------------ */
+.main-header {
+    background: var(--secondary-color);
+    box-shadow: var(--card-shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 25px;
+}
+.logo {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+}
+.nav-links {
+    display: flex;
+}
+.nav-links li {
+    margin-left: 35px;
+}
+.nav-links a {
+    color: var(--text-light);
+    font-weight: 400;
+    padding-bottom: 5px;
+}
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+.nav-icons .icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 15px;
+    color: var(--primary-color);
+    font-size: 1.2em;
+}
+
+/* ------------------ 2. Hero Section ------------------ */
+.hero-section {
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Dark overlay for better text contrast */
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.7); 
+}
+.hero-content {
+    color: var(--text-light);
+    max-width: 700px;
+}
+.tagline {
+    font-size: 1.2em;
+    color: var(--primary-color);
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 10px;
+}
+.hero-content h1 {
+    font-size: 4.5em;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 15px 40px;
+    border-radius: 2px;
+    font-weight: 700;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+.cta-button:hover {
+    background-color: #a3905e;
+}
+
+/* ------------------ 3. Product Grid ------------------ */
+.product-grid-section {
+    padding: 80px 25px;
+}
+.section-heading {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 60px;
+    color: var(--secondary-color);
+}
+.product-grid {
+    display: grid; 
+    /* 3-column layout for watches, ensuring they fit well */
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 40px;
+}
+.product-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.product-image {
+    width: 100%;
+    height: 380px; 
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+.card-details {
+    padding: 20px;
+}
+.collection-tag {
+    color: var(--primary-color);
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 5px;
+}
+.product-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+.price {
+    font-size: 1.8em;
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.add-to-cart-btn {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 4px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+.add-to-cart-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+/* ------------------ 4. Feature Section ------------------ */
+.feature-section {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    padding: 60px 0;
+    text-align: center;
+}
+.feature-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+.feature-grid > div {
+    max-width: 30%;
+}
+.feature-grid h3 {
+    color: var(--primary-color);
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+/* ------------------ 5. Footer ------------------ */
+.main-footer {
+    background-color: #0d0d0d;
+    color: #ccc;
+    padding: 25px 0;
+    text-align: center;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-links a {
+    color: #ccc;
+    margin-left: 20px;
+    font-size: 0.9em;
+}
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* ------------------ 6. Media Queries (Responsiveness) ------------------ */
+
+/* Tablet and Small Desktops */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+    .hero-content h1 {
+        font-size: 3.5em;
+    }
+    .product-grid {
+        /* Try to fit 2 columns */
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    }
+    .feature-grid {
+        flex-wrap: wrap;
+    }
+    .feature-grid > div {
+        max-width: 45%;
+        margin-bottom: 20px;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; /* Stack navigation items */
+    }
+    .nav-links {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .nav-links li {
+        margin: 5px 15px;
+    }
+    .nav-icons {
+        margin-top: 10px;
+    }
+    .hero-section {
+        height: 450px;
+    }
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+    .product-grid {
+        /* Single column on mobile */
+        grid-template-columns: 1fr; 
+    }
+    .feature-grid {
+        flex-direction: column;
+    }
+    .feature-grid > div {
+        max-width: 100%;
+    }
+    .footer-content {
+        flex-direction: column;
+    }
+    .footer-links {
+        margin-top: 15px;
+    }
+}
+
+/* --- Add this to the end of your css/style.css file --- */
+
+/* Style the container for auth links and icons */
+.nav-auth-and-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+
+/* Base style for auth links */
+.auth-link {
+    color: var(--text-light); /* Assuming --text-light is white/light color */
+    font-size: 0.9em;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+}
+
+/* Style for the Login button - Outline/Ghost style */
+.login-btn {
+    border-color: var(--primary-color); /* Gold border */
+    color: var(--primary-color);
+}
+.login-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color); /* Dark text on hover */
+}
+
+/* Style for the Register button - Solid fill style */
+.register-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color); /* Dark text */
+    border-color: var(--primary-color);
+}
+.register-btn:hover {
+    background-color: #a3905e; /* Slightly darker gold on hover */
+    border-color: #a3905e;
+}
+
+/* Adjust the icon buttons to fit with the new links */
+.icon-btn {
+    font-size: 1.2em; /* Ensure icons are slightly larger than text */
+    /* Add any other specific styling needed here */
+}
+
+
+/* --- Mobile Responsiveness Adjustment (if you previously added media queries) --- */
+@media (max-width: 768px) {
+    /* Adjustments for stacked navigation on mobile */
+    .nav-auth-and-icons {
+        margin-top: 15px;
+        justify-content: center;
+        flex-wrap: wrap; /* Ensure links wrap if space is tight */
+    }
+}
+
+
+
+
+
+
+
+
+/* Add this to style.css or update your existing product image styles */
+.product-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid rgba(199, 181, 139, 0.1); /* Very slight gold hint on border */
+}
+
+
+/* Search Overlay Styling */
+.search-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(12, 12, 14, 0.98); /* Deep Black */
+    backdrop-filter: blur(15px); /* Premium Blur Effect */
+    z-index: 9999;
+    display: none; /* Default hidden */
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.4s ease;
+}
+
+.search-content { width: 80%; max-width: 800px; text-align: center; }
+
+.search-title {
+    color: #C7B58B; /* Gold */
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.search-input-field {
+    display: flex;
+    border-bottom: 2px solid #C7B58B;
+    padding-bottom: 10px;
+}
+
+#main-search {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    outline: none;
+    font-weight: 300;
+}
+
+.search-go {
+    background: #C7B58B;
+    border: none;
+    padding: 10px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-search {
+    position: absolute;
+    top: 40px; right: 60px;
+    color: #C7B58B;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+.quick-links { margin-top: 30px; color: #888; }
+.quick-links a { color: white; margin-left: 15px; text-decoration: none; font-size: 0.9rem; }
+
+@keyframes fadeIn {
+    from { opacity: 0; } to { opacity: 1; }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Product - Elite Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin-style.css">
+    <style>
+        /* Specific Styles for Add Product Page */
+        .form-container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            max-width: 900px;
+            margin: 20px auto;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+        .full-width { grid-column: span 2; }
+        
+        .input-group { display: flex; flex-direction: column; gap: 8px; }
+        .input-group label { font-weight: bold; font-size: 14px; color: #555; }
+        
+        input, select, textarea {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 15px;
+            outline: none;
+        }
+        input:focus { border-color: var(--admin-gold); }
+        
+        .image-upload-box {
+            border: 2px dashed #ccc;
+            padding: 30px;
+            text-align: center;
+            background: #fafafa;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .image-upload-box:hover { border-color: var(--admin-gold); background: #fff; }
+        
+        .action-buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            justify-content: flex-end;
+        }
+        .btn-save { background: var(--admin-dark); color: var(--admin-gold); padding: 15px 40px; border: none; font-weight: bold; cursor: pointer; }
+        .btn-cancel { background: #eee; color: #333; padding: 15px 40px; border: none; text-decoration: none; font-size: 14px; display: inline-block; }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="admin-logo">Elite Admin</div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html">📊 Dashboard</a></li>
+            <li class="active"><a href="manage-products.html">⌚ Manage Products</a></li>
+            <li><a href="orders.html">📦 Orders</a></li>
+            <li><a href="customers.html">👥 Customers</a></li>
+            <li class="logout"><a href="../index.html">🚪 Logout</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <header class="top-bar">
+            <h1>Add Luxury Timepiece</h1>
+            <a href="manage-products.html" class="btn-cancel">← Back to List</a>
+        </header>
+
+        
+
+        <section class="form-container">
+            <form action="#">
+                <div class="form-grid">
+                    <div class="input-group full-width">
+                        <label>Product Name</label>
+                        <input type="text" placeholder="e.g. Grand Marine Chronograph" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Collection / Category</label>
+                        <select required>
+                            <option value="">Choose Category</option>
+                            <option>Men's Classic</option>
+                            <option>Women's Elegance</option>
+                            <option>Limited Edition</option>
+                            <option>Sport Series</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Retail Price ($)</label>
+                        <input type="number" placeholder="4500" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Stock Quantity</label>
+                        <input type="number" placeholder="10">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Strap Material</label>
+                        <input type="text" placeholder="e.g. Italian Leather">
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Product Description</label>
+                        <textarea rows="5" placeholder="Describe the craftsmanship, movement, and features..."></textarea>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Product Image</label>
+                        <div class="image-upload-box">
+                            <input type="file" id="file-input" style="display: none;">
+                            <label for="file-input">
+                                <strong>Click to upload</strong> or drag and drop<br>
+                                <small>(PNG, JPG, Max 2MB)</small>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="manage-products.html" class="btn-cancel" style="padding: 15px 30px;">Discard</a>
+                    <button type="submit" class="btn-save">PUBLISH WATCH</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* CSS/about-style.css */
+
+/* --- 1. About Hero Banner --- */
+.about-hero-section {
+    background-color: var(--secondary-color); /* Dark background */
+    color: var(--text-light);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about-hero-section h1 {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.about-hero-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+.tagline {
+    /* Style reused from homepage hero */
+    font-size: 1.1em;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* --- 2. Mission/Vision Section --- */
+.mission-vision-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 25px;
+    background-color: white;
+}
+
+.vision-content {
+    flex: 1;
+    max-width: 50%;
+}
+
+.mission-image {
+    flex: 1;
+    max-width: 50%;
+}
+
+.story-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section-heading-small {
+    font-size: 2.5em;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+.section-heading-small::after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    background: var(--primary-color);
+    bottom: -5px;
+    left: 0;
+}
+
+
+/* --- 3. Core Values Section --- */
+.values-section {
+    background-color: var(--background-light); /* Light background for contrast */
+    padding: 80px 0;
+    text-align: center;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.value-card {
+    background: var(--text-light);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid var(--primary-color);
+    transition: transform 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.value-card h3 {
+    font-size: 1.5em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+.value-card p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+/* --- 4. CTA to Contact --- */
+.about-cta {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    padding: 60px 0;
+    text-align: center;
+}
+.about-cta h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+.about-cta p {
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 900px) {
+    .mission-vision-section {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    .vision-content, .mission-image {
+        max-width: 100%;
+    }
+    .section-heading-small::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+@media (max-width: 600px) {
+    .about-hero-section h1 {
+        font-size: 2.5em;
+    }
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,196 @@
+/* CSS/details-style.css */
+
+/* --- 1. Main Detail Layout --- */
+.detail-page-main {
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+.product-detail-container {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* --- 2. Image Gallery --- */
+.product-image-gallery {
+    flex: 1;
+    max-width: 50%;
+}
+.main-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+.thumbnail-selector {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    justify-content: center;
+}
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+.thumbnail:hover, .thumbnail.active-thumb {
+    border-color: var(--primary-color);
+}
+
+/* --- 3. Product Info --- */
+.product-info {
+    flex: 1;
+    max-width: 50%;
+    padding-top: 20px;
+}
+.product-brand {
+    font-size: 1em;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+}
+.product-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+.price-and-status {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+.product-price {
+    font-size: 2.8em;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+.availability {
+    font-size: 1.1em;
+    color: green;
+    font-weight: 500;
+}
+.short-description {
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* --- 4. Options and Actions --- */
+.product-options {
+    margin-bottom: 30px;
+}
+.product-options label {
+    font-weight: 700;
+    margin-right: 15px;
+}
+.option-select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.product-actions {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.quantity-input {
+    width: 70px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.add-to-cart-btn-large, .buy-now-btn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.add-to-cart-btn-large {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+.add-to-cart-btn-large:hover {
+    background-color: #a3905e;
+}
+.buy-now-btn {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+}
+.buy-now-btn:hover {
+    background-color: #333;
+}
+
+/* --- 5. Guarantee Features --- */
+.guarantee-features p {
+    font-size: 0.95em;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+/* --- 6. Technical Specs Table --- */
+.technical-specs-section {
+    padding: 30px 25px 50px;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+}
+.specs-heading {
+    text-align: left;
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+.specs-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.specs-table th, .specs-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 1.1em;
+}
+.specs-table th {
+    background-color: #f9f9f9;
+    width: 30%;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+/* --- 7. Mobile Responsiveness --- */
+@media (max-width: 900px) {
+    .product-detail-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .product-image-gallery, .product-info {
+        max-width: 100%;
+    }
+    .price-and-status {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .product-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .add-to-cart-btn-large, .buy-now-btn {
+        width: 100%;
+    }
+    .specs-table th, .specs-table td {
+        font-size: 1em;
+        padding: 10px;
+    }
+}

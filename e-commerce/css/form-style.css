@@ -1,0 +1,102 @@
+/* CSS/form-style.css */
+
+/* High-Level Form Page Layout */
+.form-page-main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--secondary-color); /* Dark Background from main theme */
+    padding: 20px;
+}
+
+.form-container {
+    background-color: var(--text-light); /* White Card */
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px; /* Max width for the form card */
+    text-align: center;
+}
+
+.form-title {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--primary-color); /* Gold/Amber accent */
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* Form Group and Labels */
+.auth-form {
+    text-align: left;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: var(--text-dark);
+    font-size: 0.95em;
+}
+
+/* Input Field Styling */
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.form-group input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(201, 180, 102, 0.5); /* Gold Shadow on focus */
+}
+
+/* Submit Button Styling */
+.submit-btn {
+    width: 100%;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.submit-btn:hover {
+    background-color: #a3905e;
+    transform: translateY(-1px);
+}
+
+/* Footer Links */
+.form-footer {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: var(--text-dark);
+}
+.form-footer a {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 500px) {
+    .form-container {
+        padding: 30px 20px;
+    }
+    .form-title {
+        font-size: 1.6em;
+    }
+}
